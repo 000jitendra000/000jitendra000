@@ -64,14 +64,15 @@ Systems work across compilers, networking, and bare-metal x86.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=000jitendra000&show_icons=false&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=000jitendra000&show_icons=false&hide_border=true&hide_rank=true&bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=0969da" />
-    <img height="150" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=000jitendra000&show_icons=false&hide_border=true&hide_rank=true&bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=0969da" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=000jitendra000&show_icons=false&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=000jitendra000&show_icons=false&hide_border=true&hide_rank=true&bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=0969da" />
+    <img height="150" alt="GitHub Stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=000jitendra000&show_icons=false&hide_border=true&hide_rank=true&bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=0969da" />
   </picture>
+  &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=000jitendra000&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=000jitendra000&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76" />
-    <img height="150" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=000jitendra000&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=000jitendra000&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=000jitendra000&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76" />
+    <img height="150" alt="Top Languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=000jitendra000&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76" />
   </picture>
 </p>
 
